@@ -1,0 +1,11 @@
+{
+  "resource": "/bio-age",
+  "path": "/bio-age",
+  "httpMethod": "POST",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "body": "{\n  \"age\": 38,\n  \"bmi\": 26.1,\n  \"resting_hr\": 68,\n  \"systolic_bp\": 118,\n  \"vo2max\": 36,\n  \"sleep_hours\": 7.0,\n  \"steps_per_day\": 7000,\n  \"smoker\": false\n}",
+  "isBase64Encoded": false
+}
+
